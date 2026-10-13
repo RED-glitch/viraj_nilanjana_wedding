@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vetraag - Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="landing-body">
+    <header class="header">
+        <div class="header-content" role="button" tabindex="0"
+            onclick="window.location.href='index.html'"
+            onkeypress="if(event.key==='Enter'){window.location.href='index.html';}">
+            <div class="header-logo">
+                <img src="images/Vetraag.svg" alt="Vetraag Logo">
+            </div>
+            <div class="header-text">
+                <h1 class="header-title">Vetraag</h1>
+                <p class="header-tagline">Calm Begins Here</p>
+            </div>
+        </div>
+    </header>
+    <div id="app" class="landing-app">
+        <section class="landing-hero">
+            <div class="landing-orb orb-1"></div>
+            <div class="landing-orb orb-2"></div>
+            <div class="landing-orb orb-3"></div>
+            <div class="ambient-glow">
+                <span class="glow glow-one"></span>
+                <span class="glow glow-two"></span>
+                <span class="glow glow-three"></span>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-card">
+                    <img src="images/sparkle-accent.svg" alt="" class="floating-accent accent-leaf-bottom" aria-hidden="true">
+                    <div class="hero-logo-ring">
+                        <div class="hero-logo">
+                            <img src="images/Vetraag.svg" alt="Vetraag Logo">
+                        </div>
+                    </div>
+                    <h1 class="hero-title">Vetraag</h1>
+                    <p class="hero-tagline">Calm Begins Here</p>
+                    <p class="hero-subtext">An Ayurvedic, science-backed sanctuary helping women navigate their menopause journey with confidence, clarity, and care.</p>
+                    <div class="hero-pill">
+                        <span>Ayurveda&nbsp;+&nbsp;Science</span>
+                        <span>Personal Rituals</span>
+                        <span>Holistic Support</span>
+                    </div>
+                    <!-- <div class="hero-actions">
+                        <button class="btn btn-primary" onclick="window.location.href='welcome.html'">Start My Journey</button>
+                        <button class="btn hero-ghost-btn" onclick="window.location.href='welcome.html#about'">About Vetraag</button>
+                    </div> -->
+                    <div class="hero-actions" style="display: flex; gap: 16px;">
+                        <button class="btn hero-ghost-btn" 
+                        style="flex: 1; text-align: center;"
+                        onclick="window.location.href='welcome.html?screen=about'">
+                        About Vetraag
+                    </button>
+                        <button class="btn btn-primary" 
+                            style="flex: 1; text-align: center;"
+                            onclick="window.location.href='welcome.html?screen=profile'">
+                            Start My Journey
+                        </button>
+                    
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+
